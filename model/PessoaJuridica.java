@@ -18,7 +18,7 @@ public class PessoaJuridica extends Cliente {
 
     @Override
     public String exibirInfo() {
-        return "🏢 PESSOA JURÍDICA | " + getNome()
+        return " PESSOA JURÍDICA | " + getNome()
                 + " | CNPJ: " + getDocumento()
                 + " | Contato: " + getContato();
     }
