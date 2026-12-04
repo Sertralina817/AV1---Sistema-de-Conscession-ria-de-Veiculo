@@ -13,7 +13,7 @@ public class Utilitario extends Veiculo {
 
     @Override
     public String exibirInfo() {
-        return "🚚 UTILITÁRIO | " + getModelo() + " - " + getFabricante()
+        return " UTILITÁRIO | " + getModelo() + " - " + getFabricante()
                 + " | Ano: " + getAnoFabricacao()
                 + " | Carga: " + capacidadeCarga + "kg"
                 + " | Status: " + getStatus();
