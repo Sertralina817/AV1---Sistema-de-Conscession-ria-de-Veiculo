@@ -6,7 +6,7 @@ public abstract class Veiculo {
     private String modelo;
     private String fabricante;
     private int anoFabricacao;
-    private String status; // "disponível" ou "vendido"
+    private String status;
 
     public Veiculo(String modelo, String fabricante, int anoFabricacao) {
         if (anoFabricacao > 2027) {
