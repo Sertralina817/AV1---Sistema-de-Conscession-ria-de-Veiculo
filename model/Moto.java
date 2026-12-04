@@ -13,7 +13,7 @@ public class Moto extends Veiculo {
 
     @Override
     public String exibirInfo() {
-        return "🏍️ MOTO | " + getModelo() + " - " + getFabricante()
+        return " MOTO | " + getModelo() + " - " + getFabricante()
                 + " | Ano: " + getAnoFabricacao()
                 + " | Cilindradas: " + cilindradas
                 + " | Status: " + getStatus();
