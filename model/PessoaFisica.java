@@ -18,7 +18,7 @@ public class PessoaFisica extends Cliente {
 
     @Override
     public String exibirInfo() {
-        return "👤 PESSOA FÍSICA | " + getNome()
+        return " PESSOA FÍSICA | " + getNome()
                 + " | CPF: " + getDocumento()
                 + " | Contato: " + getContato();
     }
